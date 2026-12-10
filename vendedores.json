@@ -7,6 +7,12 @@
   "metas_unidade": {},
   "vendedores": [
     {
+      "nome": "CHESIA DA SILVA MOREIRA",
+      "slack_id": "U0CP74V53LH",
+      "unidade": "Filial Palmeira dos Índios",
+      "metas": {}
+    },
+    {
       "nome": "LAYS DA SILVA VIEIRA",
       "slack_id": "U0AKHDX4G83",
       "unidade": "Filial Palmeira dos Índios",
