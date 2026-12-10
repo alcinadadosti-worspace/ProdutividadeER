@@ -7,6 +7,12 @@
   "metas_unidade": {},
   "vendedores": [
     {
+      "nome": "LAYS DA SILVA VIEIRA",
+      "slack_id": "U0AKHDX4G83",
+      "unidade": "Filial Palmeira dos Índios",
+      "metas": {}
+    },
+    {
       "nome": "AUDA DA CONCEICAO SANTOS",
       "slack_id": "U0BG84A7VF0",
       "unidade": "Matriz Penedo",
