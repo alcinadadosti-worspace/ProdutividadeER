@@ -35,6 +35,12 @@
       "slack_id": "U0AMSCAC1HR",
       "unidade": "Matriz Penedo",
       "metas": {}
+    },
+    {
+      "nome": "teste",
+      "slack_id": "U0895CZ8HU7",
+      "unidade": "Matriz Penedo",
+      "metas": {}
     }
   ]
 }
